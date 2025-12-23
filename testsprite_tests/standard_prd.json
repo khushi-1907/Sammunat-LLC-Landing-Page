@@ -1,0 +1,124 @@
+{
+  "meta": {
+    "project": "Sammunat LLC – Corporate Landing Page",
+    "date": "2025-12-22",
+    "prepared_by": "Ruchi Kumari"
+  },
+  "product_overview": "The Sammunat LLC Landing Page is a modern, responsive, and SEO-optimized web platform built with Next.js and React. It aims to represent Sammunat LLC’s brand and services to a global audience while converting visitors into qualified leads through a clean, professional, and engaging UI/UX design.",
+  "core_goals": [
+    "Present Sammunat LLC as a trusted, global IT solutions provider.",
+    "Clearly communicate the company’s diverse service offerings and value proposition.",
+    "Generate leads through effective contact forms and calls-to-action.",
+    "Build brand credibility with testimonials and project showcases.",
+    "Enhance online visibility through performance optimization and SEO strategies.",
+    "Provide a smooth and responsive navigation experience across devices."
+  ],
+  "key_features": [
+    "Responsive Navigation Bar with company logo, menu items, sticky behavior, and mobile hamburger menu.",
+    "Hero Section with animated headline, supporting sub-headline, primary and secondary CTAs, and visual elements.",
+    "Services Section displaying core IT services as responsive cards with icons, titles, descriptions, and optional interactions.",
+    "Why Choose Sammunat section highlighting company strengths like global presence and client support.",
+    "Portfolio/Projects Section showcasing featured projects in grid or carousel format with placeholders for future expansion.",
+    "Testimonials Section with client review cards and rotating carousel animation to build trust.",
+    "Contact Form with multiple fields, client-side validation, and submission feedback, ready for backend integration.",
+    "Footer containing company overview, contact info, quick links, social media links, and legal notices.",
+    "Theme Toggle supporting Dark and Light modes for user preference."
+  ],
+  "user_flow_summary": [
+    "User lands on the homepage, greeted by an animated Hero Section conveying Sammunat’s expertise.",
+    "User navigates through menu items to explore Services, Portfolio, About, and Contact sections via the responsive Navbar.",
+    "User reads service offerings and selects 'Learn More' on services of interest for detailed info (if implemented).",
+    "User views the Why Choose Sammunat section to understand company strengths and values.",
+    "User browses showcased projects in the portfolio carousel or grid to assess company capabilities.",
+    "User reads client testimonials rotating in a carousel to gain social proof and trust.",
+    "User fills out the Contact Form with name, email, service type, and message, receives validation feedback, and submits inquiry.",
+    "User accesses footer for additional navigation, company info, and social media links, with the option to toggle theme between dark and light modes."
+  ],
+  "validation_criteria": [
+    "All core features load and function correctly across desktop, tablet, and mobile devices.",
+    "Contact Form validates required inputs and provides clear success or failure feedback upon submission.",
+    "Navigation Bar remains sticky on scroll and transforms into a hamburger menu on smaller screens.",
+    "Hero and Testimonials sections feature smooth animations without performance degradation.",
+    "Services and Projects sections display correct content with responsive layouts.",
+    "SEO best practices applied: proper meta tags, Open Graph tags, and semantic HTML are in place.",
+    "Dark and Light mode toggling functions seamlessly across the site with consistent styling.",
+    "Page rendering performance meets benchmarks typical for Next.js SSR/SSG optimizations.",
+    "Accessibility standards maintained including color contrast, keyboard navigability, and semantic structures."
+  ],
+  "code_summary": {
+    "tech_stack": [
+      "TypeScript",
+      "Next.js",
+      "React",
+      "Tailwind CSS",
+      "Framer Motion"
+    ],
+    "features": [
+      {
+        "name": "Navbar",
+        "description": "Global navigation component with responsiveness and theme toggle",
+        "files": [
+          "src/components/navbar.tsx"
+        ]
+      },
+      {
+        "name": "Hero Section",
+        "description": "Landing page hero with animated headline and CTAs",
+        "files": [
+          "src/components/hero.tsx"
+        ]
+      },
+      {
+        "name": "Services Section",
+        "description": "Grid display of company services",
+        "files": [
+          "src/components/services.tsx"
+        ]
+      },
+      {
+        "name": "Features Section",
+        "description": "Key value propositions and statistics",
+        "files": [
+          "src/components/features.tsx"
+        ]
+      },
+      {
+        "name": "Projects Section",
+        "description": "Showcase of featured projects",
+        "files": [
+          "src/components/projects.tsx"
+        ]
+      },
+      {
+        "name": "Testimonials Section",
+        "description": "Customer reviews and social proof",
+        "files": [
+          "src/components/testimonials.tsx"
+        ]
+      },
+      {
+        "name": "Contact Form",
+        "description": "Contact form with validation and submission simulation",
+        "files": [
+          "src/components/contact.tsx"
+        ]
+      },
+      {
+        "name": "Footer",
+        "description": "Global footer with links and social icons",
+        "files": [
+          "src/components/footer.tsx"
+        ]
+      },
+      {
+        "name": "Theme Toggle",
+        "description": "Dark/Light mode switcher",
+        "files": [
+          "src/components/mode-toggle.tsx",
+          "src/components/theme-provider.tsx",
+          "src/app/globals.css"
+        ]
+      }
+    ]
+  }
+}

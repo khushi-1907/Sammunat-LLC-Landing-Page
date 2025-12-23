@@ -1,0 +1,492 @@
+[
+  {
+    "id": "TC001",
+    "title": "Responsive Navigation Bar displays correctly on desktop",
+    "description": "Verify that the navigation bar displays company logo, menu items, and theme toggle correctly on desktop screen sizes with sticky behavior on scroll.",
+    "category": "functional",
+    "priority": "High",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Load homepage on desktop viewport"
+      },
+      {
+        "type": "assertion",
+        "description": "Check navigation bar displays company logo on the left"
+      },
+      {
+        "type": "assertion",
+        "description": "Check all primary menu items are visible and clickable"
+      },
+      {
+        "type": "assertion",
+        "description": "Check theme toggle button is present and functional"
+      },
+      {
+        "type": "action",
+        "description": "Scroll down the page"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify navigation bar remains sticky and visible at top of viewport"
+      }
+    ]
+  },
+  {
+    "id": "TC002",
+    "title": "Navigation Bar collapses into hamburger menu on mobile",
+    "description": "Verify navigation bar transforms into hamburger menu on smaller screens and menu expands/collapses correctly on tap.",
+    "category": "functional",
+    "priority": "High",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Load homepage on mobile viewport (e.g., iPhone 12 size)"
+      },
+      {
+        "type": "assertion",
+        "description": "Check navigation bar shows hamburger menu icon and company logo"
+      },
+      {
+        "type": "action",
+        "description": "Tap hamburger menu icon"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify expanded menu displays all menu items vertically"
+      },
+      {
+        "type": "action",
+        "description": "Select a menu item"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify navigation to the selected section or page"
+      },
+      {
+        "type": "action",
+        "description": "Tap hamburger to close menu"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify menu collapses and only hamburger icon is shown again"
+      }
+    ]
+  },
+  {
+    "id": "TC003",
+    "title": "Hero Section loads with animated headline and CTAs",
+    "description": "Check that on homepage load the Hero section headline animates smoothly and primary/secondary call-to-action buttons are visible and clickable.",
+    "category": "functional",
+    "priority": "High",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Load homepage"
+      },
+      {
+        "type": "assertion",
+        "description": "Observe that the Hero section headline animates on page load"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify primary CTA button is visible and enabled"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify secondary CTA button is visible and enabled"
+      },
+      {
+        "type": "action",
+        "description": "Click primary CTA button"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify it triggers expected navigation or action"
+      },
+      {
+        "type": "action",
+        "description": "Click secondary CTA button"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify it triggers expected navigation or action"
+      }
+    ]
+  },
+  {
+    "id": "TC004",
+    "title": "Services Section displays service cards responsively",
+    "description": "Verify that core IT service cards display with icons, titles, and descriptions correctly on desktop, tablet, and mobile viewports.",
+    "category": "functional",
+    "priority": "High",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Load homepage on desktop viewport"
+      },
+      {
+        "type": "assertion",
+        "description": "Check service cards are displayed in a grid layout with icons, titles, and descriptions"
+      },
+      {
+        "type": "action",
+        "description": "Resize viewport to tablet size"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify service cards reflow appropriately with no text clipping or overflow"
+      },
+      {
+        "type": "action",
+        "description": "Resize viewport to mobile size"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify service cards stack vertically with icons, titles, and descriptions visible"
+      },
+      {
+        "type": "action",
+        "description": "If 'Learn More' interactions exist, click them on service cards"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify detailed info or expected UI behavior occurs"
+      }
+    ]
+  },
+  {
+    "id": "TC005",
+    "title": "'Why Choose Sammunat' Section displays company strengths",
+    "description": "Verify content elements in Why Choose Sammunat section including global presence info and client support highlights are visible and styled correctly.",
+    "category": "functional",
+    "priority": "Medium",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to Why Choose Sammunat section"
+      },
+      {
+        "type": "assertion",
+        "description": "Check global presence details are present and readable"
+      },
+      {
+        "type": "assertion",
+        "description": "Check client support highlights are displayed clearly"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify text contrasts meet accessibility standards"
+      }
+    ]
+  },
+  {
+    "id": "TC006",
+    "title": "Projects Section displays featured projects in carousel/grid",
+    "description": "Verify that portfolio/projects section shows featured projects properly in grid or carousel format with placeholders for future expansion.",
+    "category": "functional",
+    "priority": "High",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Load homepage and navigate to Projects section"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify featured projects appear with images and descriptive text"
+      },
+      {
+        "type": "assertion",
+        "description": "If carousel is used, navigate through carousel items"
+      },
+      {
+        "type": "assertion",
+        "description": "Check for placeholder items indicating future project slots"
+      },
+      {
+        "type": "action",
+        "description": "Resize viewport to test responsive layout adjustments"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify projects display correctly without layout breakage on different screen sizes"
+      }
+    ]
+  },
+  {
+    "id": "TC007",
+    "title": "Testimonials Section displays rotating client reviews",
+    "description": "Verify testimonial cards render with client reviews and that the carousel rotation animates smoothly without performance issues.",
+    "category": "functional",
+    "priority": "High",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Load homepage and scroll to Testimonials section"
+      },
+      {
+        "type": "assertion",
+        "description": "Check at least one testimonial card is visible with client name and review text"
+      },
+      {
+        "type": "assertion",
+        "description": "Observe the carousel rotates testimonials automatically"
+      },
+      {
+        "type": "assertion",
+        "description": "Confirm rotation animation is smooth and does not cause layout jitter"
+      },
+      {
+        "type": "action",
+        "description": "Interact with carousel controls (if present)"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify testimonials change per control interaction"
+      }
+    ]
+  },
+  {
+    "id": "TC008",
+    "title": "Contact Form validates inputs and submits correctly",
+    "description": "Verify that the Contact Form validates all required fields client-side, provides error feedback for invalid input, and shows submission success or failure feedback.",
+    "category": "functional",
+    "priority": "High",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Navigate to Contact section"
+      },
+      {
+        "type": "action",
+        "description": "Attempt to submit the form with all fields empty"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify required field validation errors are shown for each empty field"
+      },
+      {
+        "type": "action",
+        "description": "Enter invalid email format and try to submit"
+      },
+      {
+        "type": "assertion",
+        "description": "Check for appropriate email validation error message"
+      },
+      {
+        "type": "action",
+        "description": "Fill all fields with valid data"
+      },
+      {
+        "type": "action",
+        "description": "Submit the form"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify success feedback message is displayed"
+      },
+      {
+        "type": "action",
+        "description": "Simulate backend failure and attempt to submit"
+      },
+      {
+        "type": "assertion",
+        "description": "Check failure feedback message is shown"
+      }
+    ]
+  },
+  {
+    "id": "TC009",
+    "title": "Footer displays company info and social links",
+    "description": "Verify the footer contains company overview, contact info, quick links, social media icons, and legal notices, all accessible and visible across devices.",
+    "category": "functional",
+    "priority": "Medium",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Scroll to footer on desktop view"
+      },
+      {
+        "type": "assertion",
+        "description": "Check presence of company overview text"
+      },
+      {
+        "type": "assertion",
+        "description": "Check contact info displays with correct format"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify quick navigation links are present and clickable"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify social media icons link to correct URLs"
+      },
+      {
+        "type": "assertion",
+        "description": "Check legal notices are present and readable"
+      },
+      {
+        "type": "action",
+        "description": "Repeat checks on mobile viewport"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify footer content adapts responsively and remains accessible"
+      }
+    ]
+  },
+  {
+    "id": "TC010",
+    "title": "Theme Toggle switches between Dark and Light modes",
+    "description": "Verify the theme toggle button toggles site styling between dark and light mode with persistent state and no visual glitches.",
+    "category": "functional",
+    "priority": "High",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Locate theme toggle button in navigation bar"
+      },
+      {
+        "type": "action",
+        "description": "Click toggle button to switch to dark mode"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify site background, text, and UI elements update to dark theme styling"
+      },
+      {
+        "type": "action",
+        "description": "Refresh the page"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify dark mode preference persists after refresh"
+      },
+      {
+        "type": "action",
+        "description": "Click toggle button again to switch to light mode"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify site reverts to light theme styling"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify no flickers or styling glitches occur during toggle transitions"
+      }
+    ]
+  },
+  {
+    "id": "TC011",
+    "title": "SEO metadata and semantic HTML are properly set",
+    "description": "Verify that the homepage contains proper meta tags, Open Graph tags, and semantic HTML elements supporting SEO best practices.",
+    "category": "functional",
+    "priority": "Medium",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Inspect page source or use browser dev tools on homepage"
+      },
+      {
+        "type": "assertion",
+        "description": "Check for presence of meta description tag with relevant content"
+      },
+      {
+        "type": "assertion",
+        "description": "Check Open Graph tags like og:title, og:description, and og:image are populated"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify semantic HTML5 elements (header, nav, main, section, footer) are used appropriately"
+      }
+    ]
+  },
+  {
+    "id": "TC012",
+    "title": "Page performance meets Next.js SSR/SSG benchmarks",
+    "description": "Verify that page load times and rendering performance meet typical standards for Next.js server-side rendering or static generation optimizations.",
+    "category": "performance",
+    "priority": "High",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Load homepage on stable internet connection"
+      },
+      {
+        "type": "assertion",
+        "description": "Check page Time to First Byte (TTFB) is under 500ms"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify Largest Contentful Paint (LCP) is under 2 seconds"
+      },
+      {
+        "type": "assertion",
+        "description": "Ensure JavaScript bundle sizes are optimized and within expected limits"
+      }
+    ]
+  },
+  {
+    "id": "TC013",
+    "title": "Site accessibility: color contrast and keyboard navigability",
+    "description": "Verify all site sections meet accessibility standards for color contrast and can be fully navigated using keyboard controls.",
+    "category": "accessibility",
+    "priority": "High",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Test color contrast ratios of text vs background in all major sections using accessibility tools"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify all text meets minimum contrast ratio of 4.5:1 for normal text"
+      },
+      {
+        "type": "action",
+        "description": "Use keyboard (Tab, Shift+Tab) to navigate through header, main content, form fields, buttons, and footer links"
+      },
+      {
+        "type": "assertion",
+        "description": "Ensure all interactive elements receive focus in logical order"
+      },
+      {
+        "type": "assertion",
+        "description": "Check focus outlines are visible and distinct"
+      }
+    ]
+  },
+  {
+    "id": "TC014",
+    "title": "Contact Form handles edge cases and invalid data gracefully",
+    "description": "Verify form handles edge input cases such as max input lengths, special characters, and empty optional fields without breaking or unexpected behavior.",
+    "category": "error handling",
+    "priority": "Medium",
+    "steps": [
+      {
+        "type": "action",
+        "description": "Fill form with maximum allowed characters in text fields"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify form accepts max length input and no clipping or crashes occur"
+      },
+      {
+        "type": "action",
+        "description": "Enter special characters and emojis in message field"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify no errors or injection issues occur"
+      },
+      {
+        "type": "action",
+        "description": "Leave optional fields empty and submit"
+      },
+      {
+        "type": "assertion",
+        "description": "Verify form submits successfully with optional fields empty"
+      }
+    ]
+  }
+]
